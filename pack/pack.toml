@@ -1,0 +1,13 @@
+name = "Automation SMP"
+author = "Oracle"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b4ccb7f335dc798e81517c54de2a8683586186dafaad9f2efd8ff11c3c016147"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
