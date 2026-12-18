@@ -1,0 +1,13 @@
+name = "World Switcher"
+filename = "worldswitcher-1.5.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/4JiVuE1B/versions/vFGshlQy/worldswitcher-1.5.2.jar"
+hash-format = "sha512"
+hash = "472a348263f2004c37ff39b20704ba4737dda977deae21a571dc2fe490edcd146eb13eecf4f6caa8df783cdf5eb506cce190f2a14124cc6d52481f702f77bde6"
+
+[update]
+[update.modrinth]
+mod-id = "4JiVuE1B"
+version = "vFGshlQy"

@@ -299,3 +299,8 @@ metafile = true
 file = "mods/waystones.pw.toml"
 hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
+
+[[files]]
+file = "mods/world-switcher.pw.toml"
+hash = "3ff2c7cf379271766f3667469de82614d849cfe968210409ec92276ee7107421"
+metafile = true
